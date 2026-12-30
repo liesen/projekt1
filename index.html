@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interstellar Taxi</title>
+  <link rel="icon" type="image/gif" href="final/resources/images/shipicon.gif" />
+  <link rel="stylesheet" href="web/style.css" />
+</head>
+<body>
+  <main class="shell">
+    <div id="game-stage" class="stage">
+      <canvas
+        id="game-canvas"
+        width="640"
+        height="480"
+        tabindex="0"
+        aria-label="Interstellar Taxi game canvas"
+      ></canvas>
+
+      <div id="hud-bar" class="hud-bar" hidden>
+        <span id="p1-stats" class="hud-p1">P1</span>
+        <span id="p2-stats" class="hud-p2">P2</span>
+      </div>
+    </div>
+
+    <footer class="toolbar">
+      <div class="controls-legend">
+        <span><strong class="p1-label">P1 (Blue):</strong> Arrow keys</span>
+        <span><strong class="p2-label">P2 (Red):</strong> W A S D</span>
+        <span><strong>Pause:</strong> P</span>
+        <span><strong>Menu:</strong> ESC</span>
+      </div>
+
+      <div class="toolbar-actions">
+        <span id="audio-hint" class="audio-hint">Click or press any key to enable audio</span>
+        <button id="btn-mute" type="button" class="btn" aria-pressed="false">Sound: On (M)</button>
+        <button id="btn-fullscreen" type="button" class="btn">Fullscreen</button>
+      </div>
+    </footer>
+  </main>
+
+  <script type="module" src="web/js/main.js"></script>
+</body>
+</html>
